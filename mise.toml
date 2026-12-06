@@ -4,6 +4,6 @@ idiomatic_version_file_enable_tools = ["rust"]
 [tools]
 just = "1.59.0"
 "cargo:wasm-bindgen-cli" = "0.2.130"
-"aqua:EmbarkStudios/cargo-deny" = "0.20.2"
+"aqua:EmbarkStudios/cargo-deny" = "0.22.3"
 "cargo:espflash" = "4.7.0"
 gitleaks = "8.30.1"

@@ -19,7 +19,7 @@ t133a01 = { path = "../t133a01" }
 embassy-sync = "=0.8.0"
 embassy-time = "=0.5.1"
 embassy-futures = "=0.1.2"
-heapless = "=0.9.3"
+heapless = "=0.9.4"
 nb = "=1.1.0"
 static_cell = "=2.1.1"
 trouble-host = { version = "=0.8.0", default-features = false, features = [
@@ -30,7 +30,7 @@ trouble-host = { version = "=0.8.0", default-features = false, features = [
 
 [dev-dependencies]
 serde_json = "=1.0.154"
-bt-hci = "=0.10.1"
+bt-hci = "=0.11.0"
 bt-hci-transport = "=0.1.0"
 embedded-io = "=0.7.1"
 critical-section = { version = "=1.2.0", features = ["std"] }

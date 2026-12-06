@@ -31,7 +31,7 @@ device-ui = { path = "../crates/device-ui" }
 device-runtime = { path = "../crates/device-runtime" }
 e1004-bsp = { path = "../crates/e1004-bsp" }
 t133a01 = { path = "../crates/t133a01" }
-esp-hal = { version = "=1.2.2", features = ["esp32s3", "unstable"] }
+esp-hal = { version = "=1.2.3", features = ["esp32s3", "unstable"] }
 esp-rtos = { version = "=0.4.0", features = [
   "esp32s3",
   "embassy",
@@ -57,7 +57,7 @@ embedded-hal-bus = "=0.3.0"
 embedded-sdmmc = { version = "=0.10.0", default-features = false }
 nb = "=1.1.0"
 static_cell = "=2.1.1"
-heapless = "=0.9.3"
+heapless = "=0.9.4"
 portable-atomic = "=1.15.0"
 
 [profile.release]
